@@ -19,6 +19,16 @@
       "italic": true
     },
     {
+      "type": "separator",
+      "date": "",
+      "hour": "",
+      "text": "",
+      "color": "#8a3525",
+      "size": 42,
+      "bold": true,
+      "italic": false
+    },
+    {
       "type": "entry",
       "date": "26.08.2017",
       "hour": "11:55",
@@ -179,6 +189,16 @@
       "italic": false
     },
     {
+      "type": "separator",
+      "date": "",
+      "hour": "",
+      "text": "",
+      "color": "#8c2019",
+      "size": 49,
+      "bold": true,
+      "italic": true
+    },
+    {
       "type": "entry",
       "date": "",
       "hour": "",
@@ -195,16 +215,6 @@
       "text": "TOP 58 ZDOBYTEGO $REBRA",
       "color": "#491808",
       "size": 32,
-      "bold": true,
-      "italic": false
-    },
-    {
-      "type": "separator",
-      "date": "",
-      "hour": "",
-      "text": "",
-      "color": "#8a3525",
-      "size": 42,
       "bold": true,
       "italic": false
     }
