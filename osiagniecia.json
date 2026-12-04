@@ -1,0 +1,192 @@
+{
+  "title": "KRONIKA WOJOWNIKA",
+  "subtitle": "Osiągnięcia postaci",
+  "titleSize": 61,
+  "titleColor": "#741a12",
+  "subtitleSize": 32,
+  "font": "Georgia",
+  "width": 600,
+  "gap": 9,
+  "entries": [
+    {
+      "type": "entry",
+      "date": "",
+      "hour": "",
+      "text": "FCB>KB>NRT>PL>RES>-U-",
+      "color": "#093607",
+      "size": 33,
+      "bold": true,
+      "italic": true
+    },
+    {
+      "type": "entry",
+      "date": "26.08.2017",
+      "hour": "11:55",
+      "text": "TOP 1 BITEW",
+      "color": "#a52118",
+      "size": 32,
+      "bold": true,
+      "italic": false
+    },
+    {
+      "type": "entry",
+      "date": "09.11.2017",
+      "hour": "07:42",
+      "text": "TOP 35 ZDOBYTEGO $REBRA",
+      "color": "#172c8a",
+      "size": 32,
+      "bold": true,
+      "italic": false
+    },
+    {
+      "type": "entry",
+      "date": "05.12.2017",
+      "hour": "17:50",
+      "text": "TOP 1 ZWYCIĘSTW",
+      "color": "#87352a",
+      "size": 32,
+      "bold": true,
+      "italic": false
+    },
+    {
+      "type": "entry",
+      "date": "02.04.2018",
+      "hour": "00:30",
+      "text": "333 TURNIEJ WYGRANY",
+      "color": "#a52118",
+      "size": 32,
+      "bold": true,
+      "italic": false
+    },
+    {
+      "type": "entry",
+      "date": "04.04.2018",
+      "hour": "04:33",
+      "text": "TOP 30 ZDOBYTEGO $REBRA",
+      "color": "#28591f",
+      "size": 32,
+      "bold": true,
+      "italic": false
+    },
+    {
+      "type": "entry",
+      "date": "10.08.2018",
+      "hour": "22:44",
+      "text": "TOP 25 ZDOBYTEGO $REBRA",
+      "color": "#732666",
+      "size": 32,
+      "bold": true,
+      "italic": false
+    },
+    {
+      "type": "entry",
+      "date": "11.10.2018",
+      "hour": "07:58",
+      "text": "TOP 20 ZDOBYTEGO $REBRA",
+      "color": "#271b13",
+      "size": 32,
+      "bold": true,
+      "italic": false
+    },
+    {
+      "type": "entry",
+      "date": "18.10.2019",
+      "hour": "00:30",
+      "text": "444 TURNIEJ WYGRANY",
+      "color": "#6f2459",
+      "size": 32,
+      "bold": true,
+      "italic": false
+    },
+    {
+      "type": "entry",
+      "date": "17.11.2019",
+      "hour": "16:37",
+      "text": "TOP 15 ZDOBYTEGO $REBRA",
+      "color": "#87352a",
+      "size": 32,
+      "bold": true,
+      "italic": false
+    },
+    {
+      "type": "entry",
+      "date": "19.02.2021",
+      "hour": "16:26",
+      "text": "OSIĄGNIĘTY POZIOM 100LVL",
+      "color": "#a52118",
+      "size": 32,
+      "bold": true,
+      "italic": false
+    },
+    {
+      "type": "entry",
+      "date": "13.04.2021",
+      "hour": "00:30",
+      "text": "555 TURNIEJ WYGRANY",
+      "color": "#172c8a",
+      "size": 32,
+      "bold": true,
+      "italic": false
+    },
+    {
+      "type": "entry",
+      "date": "07.10.2022",
+      "hour": "00:30",
+      "text": "666 TURNIEJ WYGRANY",
+      "color": "#28591f",
+      "size": 32,
+      "bold": true,
+      "italic": false
+    },
+    {
+      "type": "entry",
+      "date": "11.07.2023",
+      "hour": "05:17",
+      "text": "TOP 10 ZDOBYTEGO $REBRA",
+      "color": "#271b13",
+      "size": 32,
+      "bold": true,
+      "italic": false
+    },
+    {
+      "type": "entry",
+      "date": "01.03.2024",
+      "hour": "00:30",
+      "text": "777 TURNIEJ WYGRANY",
+      "color": "#732666",
+      "size": 32,
+      "bold": true,
+      "italic": false
+    },
+    {
+      "type": "entry",
+      "date": "19.05.2024",
+      "hour": "19:55",
+      "text": "TOP 9 ZDOBYTEGO $REBRA",
+      "color": "#8d4a0b",
+      "size": 32,
+      "bold": true,
+      "italic": false
+    },
+    {
+      "type": "entry",
+      "date": "25.07.2024",
+      "hour": "14:00",
+      "text": "WIELKI RESET",
+      "color": "#9e1d13",
+      "size": 42,
+      "bold": true,
+      "italic": false
+    },
+    {
+      "type": "separator",
+      "date": "",
+      "hour": "",
+      "text": "",
+      "color": "#8a3525",
+      "size": 42,
+      "bold": true,
+      "italic": false
+    }
+  ]
+}
