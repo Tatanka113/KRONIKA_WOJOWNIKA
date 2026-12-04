@@ -8,7 +8,18 @@
   "width": 600,
   "gap": 9,
   "sideDecor": true,
-  "stamps": [],
+  "stamps": [
+    {
+      "kind": "geometry",
+      "side": "both",
+      "y": 908,
+      "x": 240,
+      "size": 150,
+      "color": "#8e4b26",
+      "opacity": 86,
+      "mirror": false
+    }
+  ],
   "entries": [
     {
       "type": "entry",
@@ -31,7 +42,7 @@
       "size": 49,
       "bold": true,
       "italic": false,
-      "sepStyle": "legacy",
+      "sepStyle": "classic",
       "sepWidth": 100,
       "sepHeight": 0,
       "sepBefore": 0,
@@ -378,15 +389,96 @@
       "italic": false
     },
     {
+      "type": "entry",
+      "date": "11.01.2026",
+      "hour": "19:48",
+      "text": "TOP 47 ZDOBYTEGO $REBRA",
+      "color": "#583428",
+      "size": 32,
+      "bold": true,
+      "italic": false
+    },
+    {
+      "type": "entry",
+      "date": "20.01.2026",
+      "hour": "05:46",
+      "text": "TOP 46 ZDOBYTEGO $REBRA",
+      "color": "#0e5579",
+      "size": 32,
+      "bold": true,
+      "italic": false
+    },
+    {
+      "type": "entry",
+      "date": "16.02.2026",
+      "hour": "17:15",
+      "text": "TOP 45 ZDOBYTEGO $REBRA",
+      "color": "#601216",
+      "size": 32,
+      "bold": true,
+      "italic": false
+    },
+    {
+      "type": "entry",
+      "date": "24.02.2026",
+      "hour": "06:03",
+      "text": "TOP 44 ZDOBYTEGO $REBRA",
+      "color": "#0d4a37",
+      "size": 32,
+      "bold": true,
+      "italic": false
+    },
+    {
+      "type": "entry",
+      "date": "04.06.2026",
+      "hour": "02:07",
+      "text": "TOP 43 ZDOBYTEGO $REBRA",
+      "color": "#441148",
+      "size": 32,
+      "bold": true,
+      "italic": false
+    },
+    {
+      "type": "entry",
+      "date": "17.06.2026",
+      "hour": "08:55",
+      "text": "TOP 1 WORLD BITEW",
+      "color": "#d01406",
+      "size": 32,
+      "bold": true,
+      "italic": false
+    },
+    {
+      "type": "entry",
+      "date": "11.07.2026",
+      "hour": "00:30",
+      "text": "TOP 5 WORLD TURNIEJÓW",
+      "color": "#550802",
+      "size": 32,
+      "bold": true,
+      "italic": false
+    },
+    {
+      "type": "entry",
+      "date": "28.10.2026",
+      "hour": "00:30",
+      "text": "999 TURNIEJ WYGRANY",
+      "color": "#564101",
+      "size": 32,
+      "bold": true,
+      "italic": false
+    },
+    {
       "type": "separator",
       "date": "",
       "hour": "",
       "text": "",
-      "color": "#1d01ef",
+      "color": "#b05c3d",
       "size": 95,
       "bold": true,
       "italic": false,
       "sepStyle": "skull",
+      "sepTint": true,
       "sepWidth": 100,
       "sepHeight": 0,
       "sepBefore": 0,
