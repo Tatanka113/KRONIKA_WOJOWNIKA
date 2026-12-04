@@ -209,11 +209,121 @@
       "italic": false
     },
     {
+      "type": "separator",
+      "date": "",
+      "hour": "",
+      "text": "",
+      "color": "#8c2019",
+      "size": 49,
+      "bold": true,
+      "italic": false
+    },
+    {
       "type": "entry",
       "date": "25.08.2024",
       "hour": "18:51",
       "text": "TOP 58 ZDOBYTEGO $REBRA",
       "color": "#491808",
+      "size": 32,
+      "bold": true,
+      "italic": false
+    },
+    {
+      "type": "entry",
+      "date": "20.10.2024",
+      "hour": "01:19",
+      "text": "TOP 57 ZDOBYTEGO $REBRA",
+      "color": "#8c2019",
+      "size": 32,
+      "bold": true,
+      "italic": false
+    },
+    {
+      "type": "entry",
+      "date": "05.12.2024",
+      "hour": "01:24",
+      "text": "TOP 56 ZDOBYTEGO $REBRA",
+      "color": "#041249",
+      "size": 32,
+      "bold": true,
+      "italic": false
+    },
+    {
+      "type": "entry",
+      "date": "08.12.2024",
+      "hour": "00:57",
+      "text": "TOP 55 ZDOBYTEGO $REBRA",
+      "color": "#8e5a01",
+      "size": 32,
+      "bold": true,
+      "italic": false
+    },
+    {
+      "type": "entry",
+      "date": "18.01.2025",
+      "hour": "00:59",
+      "text": "TOP 54 ZDOBYTEGO $REBRA",
+      "color": "#024003",
+      "size": 32,
+      "bold": true,
+      "italic": false
+    },
+    {
+      "type": "entry",
+      "date": "25.01.2025",
+      "hour": "10:21",
+      "text": "TOP 53 ZDOBYTEGO $REBRA",
+      "color": "#131613",
+      "size": 32,
+      "bold": true,
+      "italic": false
+    },
+    {
+      "type": "entry",
+      "date": "26.02.2025",
+      "hour": "04:17",
+      "text": "TOP 52 ZDOBYTEGO $REBRA",
+      "color": "#360345",
+      "size": 32,
+      "bold": true,
+      "italic": false
+    },
+    {
+      "type": "entry",
+      "date": "16.05.2025",
+      "hour": "18:55",
+      "text": "TOP 51 ZDOBYTEGO $REBRA",
+      "color": "#792501",
+      "size": 32,
+      "bold": true,
+      "italic": false
+    },
+    {
+      "type": "entry",
+      "date": "17.05.2025",
+      "hour": "02:24",
+      "text": "TOP 50 ZDOBYTEGO $REBRA",
+      "color": "#740202",
+      "size": 32,
+      "bold": true,
+      "italic": false
+    },
+    {
+      "type": "entry",
+      "date": "13.07.2025",
+      "hour": "01:14",
+      "text": "TOP 49 ZDOBYTEGO $REBRA",
+      "color": "#040042",
+      "size": 32,
+      "bold": true,
+      "italic": false
+    },
+    {
+      "type": "entry",
+      "date": "17.07.2025",
+      "hour": "00:30",
+      "text": "888 TURNIEJ WYGRANY",
+      "color": "#02485f",
       "size": 32,
       "bold": true,
       "italic": false
