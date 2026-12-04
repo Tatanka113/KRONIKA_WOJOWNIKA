@@ -7,6 +7,8 @@
   "font": "Georgia",
   "width": 600,
   "gap": 9,
+  "sideDecor": true,
+  "stamps": [],
   "entries": [
     {
       "type": "entry",
@@ -14,19 +16,26 @@
       "hour": "",
       "text": "FCB>KB>NRT>PL>RES>-U-",
       "color": "#093607",
-      "size": 33,
+      "size": 35,
       "bold": true,
-      "italic": true
+      "italic": true,
+      "font": "Georgia",
+      "worn": true
     },
     {
       "type": "separator",
       "date": "",
       "hour": "",
       "text": "",
-      "color": "#8a3525",
-      "size": 42,
+      "color": "#7f1e05",
+      "size": 49,
       "bold": true,
-      "italic": false
+      "italic": false,
+      "sepStyle": "legacy",
+      "sepWidth": 100,
+      "sepHeight": 0,
+      "sepBefore": 0,
+      "sepAfter": 0
     },
     {
       "type": "entry",
@@ -196,7 +205,12 @@
       "color": "#8c2019",
       "size": 49,
       "bold": true,
-      "italic": true
+      "italic": true,
+      "sepStyle": "legacy",
+      "sepWidth": 100,
+      "sepHeight": 0,
+      "sepBefore": 0,
+      "sepAfter": 0
     },
     {
       "type": "entry",
@@ -216,7 +230,12 @@
       "color": "#8c2019",
       "size": 49,
       "bold": true,
-      "italic": false
+      "italic": false,
+      "sepStyle": "legacy",
+      "sepWidth": 100,
+      "sepHeight": 0,
+      "sepBefore": 0,
+      "sepAfter": 0
     },
     {
       "type": "entry",
@@ -327,6 +346,51 @@
       "size": 32,
       "bold": true,
       "italic": false
+    },
+    {
+      "type": "entry",
+      "date": "19.09.2025",
+      "hour": "22:32",
+      "text": "TOP 1 BITEW",
+      "color": "#ec1809",
+      "size": 32,
+      "bold": true,
+      "italic": false
+    },
+    {
+      "type": "entry",
+      "date": "14.11.2025",
+      "hour": "22:09",
+      "text": "TOP 48 ZDOBYTEGO $REBRA",
+      "color": "#085f02",
+      "size": 32,
+      "bold": true,
+      "italic": false
+    },
+    {
+      "type": "entry",
+      "date": "12.12.2025",
+      "hour": "14:27",
+      "text": "TOP 1 ZWYCIĘSTW",
+      "color": "#c35004",
+      "size": 32,
+      "bold": true,
+      "italic": false
+    },
+    {
+      "type": "separator",
+      "date": "",
+      "hour": "",
+      "text": "",
+      "color": "#1d01ef",
+      "size": 95,
+      "bold": true,
+      "italic": false,
+      "sepStyle": "skull",
+      "sepWidth": 100,
+      "sepHeight": 0,
+      "sepBefore": 0,
+      "sepAfter": 0
     }
   ]
 }
